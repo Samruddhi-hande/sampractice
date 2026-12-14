@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .dashboard {
+            display: flex;
+            width: 100%;
+            min-height: 300px;
+            gap: 15px;
+            background-color: #e5e7eb;
+            padding: 15px;
+        }
+
+        .section {
+            width: 150px;
+            padding: 25px;
+            color: white;
+            text-align: center;
+        }
+
+        .sidebar {
+            background-color: #2563eb;
+            flex-grow: 1;
+        }
+
+        .main-content {
+            background-color: #16a34a;
+            flex-grow: 2;
+        }
+
+        .notifications {
+            background-color: #ea580c;
+            flex-grow: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Dashboard</h2>
+
+    <div class="dashboard">
+        <div class="section sidebar">Sidebar</div>
+        <div class="section main-content">Main Content</div>
+        <div class="section notifications">Notifications</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
