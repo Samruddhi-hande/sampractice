@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Grid</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+            background-color: #f1f1f1;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .product-container {
+            /* Write your grid CSS here */
+            width: 300px;
+            border: brown solid;
+            display: grid;
+            grid-template-columns: 1fr 1fr 200px;
+            grid-template-rows: 1fr 1fr 2fr 2fr;
+            gap: 10px;
+        }
+
+        .product {
+            background-color: white;
+            
+            padding: 25px;
+            border: 1px solid #c75e5e;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="product-container">
+
+        <div class="product">Product 1</div>
+        <div class="product">Product 2</div>
+        <div class="product">Product 3</div>
+        <div class="product">Product 4</div>
+        <div class="product">Product 5</div>
+        <div class="product">Product 6</div>
+
+    </div>
+
+</body>
+</html>
