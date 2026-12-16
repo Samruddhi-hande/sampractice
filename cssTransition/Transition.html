@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animated Buttons</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+            padding: 50px;
+            text-align: center;
+        }
+
+        .button {
+            padding: 15px 30px;
+            margin: 15px;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+
+            /* Add transition here */
+            
+        }
+        .button:hover{
+            background-color: #00e80c;
+            transform: translateY(800px);
+            transition: transform 5s;
+        }
+        .button-1 {
+                    background-color: #666353;
+
+            animation: changeToRed 2s ;
+            
+        }
+        
+        .button-2 {
+            background-color: #2e7d32;
+        }
+
+        .button-3 {
+            background-color: #ef6c00;
+        }
+
+        .button-4 {
+            background-color: #8e24aa;
+        }
+
+        /* Add different hover effects */
+
+    </style>
+</head>
+<body>
+
+    <h1>Interactive Buttons</h1>
+
+    <button class="button button-1">Get Started</button>
+
+    <button class="button button-2">Explore</button>
+
+    <button class="button button-3">Learn More</button>
+
+    <button class="button button-4">Contact Us</button>
+
+</body>
+</html>
